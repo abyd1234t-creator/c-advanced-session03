@@ -1,0 +1,14 @@
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\bin\Debug\net8.0\task 3 adv C#.exe
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\bin\Debug\net8.0\task 3 adv C#.deps.json
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\bin\Debug\net8.0\task 3 adv C#.runtimeconfig.json
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\bin\Debug\net8.0\task 3 adv C#.dll
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\bin\Debug\net8.0\task 3 adv C#.pdb
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.AssemblyInfoInputs.cache
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.AssemblyInfo.cs
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.csproj.CoreCompileInputs.cache
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.dll
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\refint\task 3 adv C#.dll
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.pdb
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\task 3 adv C#.genruntimeconfig.cache
+C:\Users\A7md\source\repos\task 3 adv C#\task 3 adv C#\obj\Debug\net8.0\ref\task 3 adv C#.dll
